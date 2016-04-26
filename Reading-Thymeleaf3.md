@@ -6,7 +6,7 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
 バージョンやビルド番号を取得するためのクラス。
 
-```
+```java
     public static final String VERSION;
     public static final String BUILD_TIMESTAMP;
 
