@@ -10,7 +10,10 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
 ## ITemplateEngine
 
-テンプレートエンジンの定義。
+テンプレートエンジンの定義。テンプレートを処理するんだね。
+
+* Throttled
+  * バックプレッシャーとかのリアクティブ系で使うみたい。それ系のプロセッサーを見たら分かるのかな。
 
 ### TemplateEngine
 
