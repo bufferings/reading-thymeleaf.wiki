@@ -1,22 +1,26 @@
 http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
+# templatemode
+
+# templateresolver
+
+# templateresource
+
 # thymeleaf
+
+## TemplateSpec
+
+テンプレートエンジンがテンプレートを処理するのに必要な仕様情報。処理するときにデータを保持するためのコンテキストと間違えないようにねって。
+
+* template
+  * 必須。通常はテンプレート名。 `StringTemplateResolver` の場合はテンプレート自体の文字列。
+* templateMode
+  * リゾルバーの設定に関係なく、強制したい場合に設定。 `null` でもいい。
+* templateSelectors
+  * マークアップ専用。一部を使いたい時に。 `AttoParser` のセレクターだって。
 
 ## Thymeleaf
 
 バージョンやビルド番号を取得するためのクラス。
 
 BUILD_TIMESTAMPは `yyyy-MM-dd'T'HH:mm:ssZ` っぽい。実際には見てないけど。pomにリソースフィルターが設定してある。
-
-## TemplateSpec
-
-テンプレートエンジンがテンプレートを処理するのに必要な仕様情報。処理するときにデータを保持するためのコンテキストと間違えないようにね。
-
-* template
-* templateMode
-
-# templatemode
-
-# templateresolver
-
-# templateresource
