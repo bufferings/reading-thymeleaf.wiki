@@ -15,9 +15,12 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 * template
   * 必須。通常はテンプレート名。 `StringTemplateResolver` の場合はテンプレート自体の文字列。
 * templateMode
-  * リゾルバーの設定に関係なく、強制したい場合に設定。 `null` でもいい。
+  * リゾルバーの設定に関係なく、強制したい場合にだけ設定。 `null` 可。
 * templateSelectors
   * マークアップ専用。一部を使いたい時に。 `AttoParser` のセレクターだって。
+* templateResolutionAttributes
+  * テンプレートリゾルバーに渡される属性
+  * テンプレートの一部とみなされるから、このMapの値は `equals` と `hashCode` 実装してないといけない。のでStringのMapが良いよ。
 
 ## Thymeleaf
 
