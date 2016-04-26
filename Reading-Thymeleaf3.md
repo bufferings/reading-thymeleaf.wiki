@@ -1,5 +1,11 @@
-# org.thymeleaf.templatemode
+# thymeleaf
 
-# org.thymeleaf.templateresolver
+## Thymeleaf
 
-# org.thymeleaf.templateresource
+バージョンやビルド番号を取得するためのクラス。
+
+# templatemode
+
+# templateresolver
+
+# templateresource
