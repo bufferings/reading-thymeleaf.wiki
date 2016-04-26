@@ -8,6 +8,13 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
 # thymeleaf
 
+
+## TemplateEngine
+
+`ITemplateEngine` の out-of-the-box 実装。
+
+（いまここ）
+
 ## ITemplateEngine
 
 テンプレートエンジンの定義。テンプレートを処理するんだね。
@@ -15,17 +22,13 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 * Throttled
   * バックプレッシャーとかのリアクティブ系で使うみたい。それ系のプロセッサーを見たら分かるのかな。
 
-### TemplateEngine
+## EngineConfiguration
 
-`ITemplateEngine` の out-of-the-box 実装。
+`ITemplateEngine` のデフォルト実装。 `TemplateEngine` のみから使用される。
 
 ## IEngineConfiguration
 
 `ITemplateEngine` の設定。
-
-### EngineConfiguration
-
-`ITemplateEngine` のデフォルト実装。 `TemplateEngine` のみから使用される。
 
 ## TemplateSpec
 
