@@ -8,6 +8,14 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
 # thymeleaf
 
+## IEngineConfiguration
+
+`ITemplateEngine` の設定。
+
+### EngineConfiguration
+
+`IEngineConfiguration` のデフォルト実装。　`TemplateEngine` のみから使用される。
+
 ## TemplateSpec
 
 テンプレートエンジンがテンプレートを処理するのに必要な仕様情報。処理するときにデータを保持するためのコンテキストと間違えないようにねって。
