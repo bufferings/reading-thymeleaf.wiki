@@ -19,8 +19,15 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
 テンプレートエンジンの定義。テンプレートを処理するんだね。
 
-* Throttled
-  * バックプレッシャーとかのリアクティブ系で使うみたい。それ系のプロセッサーを見たら分かるのかな。
+* Throttledはリアクティブ用
+
+## IThrottledTemplateProcessor
+
+* バックプレッシャーとかのリアクティブ系で使うみたい。それ系のプロセッサー実装を見たら分かるのかな。今はまだ分かってない。
+
+## DialectConfiguration
+
+ダイアレクトの設定っぽい。 `IDialect` あたりを見るときに出てくるんかな。
 
 ## EngineConfiguration
 
