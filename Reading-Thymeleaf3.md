@@ -23,4 +23,4 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
 バージョンやビルド番号を取得するためのクラス。
 
-BUILD_TIMESTAMPは `yyyy-MM-dd'T'HH:mm:ssZ` っぽい。実際には見てないけど。pomにリソースフィルターが設定してある。
+`BUILD_TIMESTAMP` は `yyyy-MM-dd'T'HH:mm:ssZ` っぽい。実際には見てないけど。pomにリソースフィルターが設定してある。
