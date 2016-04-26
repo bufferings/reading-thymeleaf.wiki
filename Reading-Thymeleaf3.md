@@ -15,6 +15,8 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
 （いまここ）
 
+あれ？Javadocにないクラスがいくつかあるなぁ。
+
 ## ITemplateEngine
 
 テンプレートエンジンの定義。テンプレートを処理するんだね。
