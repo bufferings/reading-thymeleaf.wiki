@@ -31,7 +31,7 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 * Message Resolvers
   * i18n用
   * 指定してなかったら `StandardMessageResolver` が使用される
-* Link Builder
+* Link Builders
   * URL生成用
   * 指定してなかったら `StandardLinkBuilder` が使用される。それは特定のタイプのURLに対して、Servlet APIを使用する。
 * Cache Manager
@@ -52,7 +52,11 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 ### Inside
 
 * 処理時間を出力するためのTimerロガーがある
-* (イマココ)
+* decoupledTemplateLogicResolver, engineContextFactoryがきになるけど。
+* まぁ特に他には何もしてない。
+* TemplateManagerってのがでてきてそれがprocessしてるっぽい
+* Dialectにはprefixが重要っぽい
+
 
 
 ## package private
