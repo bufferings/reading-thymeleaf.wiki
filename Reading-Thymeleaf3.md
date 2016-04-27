@@ -1,13 +1,48 @@
 http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
-# templatemode
-
 # templateresolver
+
+## AbstractConfigurableTemplateResolver.java
+
+## AbstractTemplateResolver.java
+
+## ClassLoaderTemplateResolver.java
+
+## DefaultTemplateResolver.java
+
+## FileTemplateResolver.java
+
+## ITemplateResolver.java
+
+## ServletContextTemplateResolver.java
+
+## StringTemplateResolver.java
+
+## TemplateResolution.java
+
+## UrlTemplateResolver.java
 
 # templateresource
 
-# thymeleaf
+## ClassLoaderTemplateResource.java
 
+## FileTemplateResource.java
+
+## ITemplateResource.java
+
+## ServletContextTemplateResource.java
+
+## StringTemplateResource.java
+
+## TemplateResourceUtils.java
+
+## UrlTemplateResource.java
+
+# templateMode
+
+HTML, XML, TEXT, JAVASCRIPT, CSS, RAW
+
+# thymeleaf
 
 ## TemplateEngine
 
