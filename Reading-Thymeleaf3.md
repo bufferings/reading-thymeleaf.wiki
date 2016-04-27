@@ -15,7 +15,10 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
 （いまここ）
 
-あれ？Javadocにないクラスがいくつかあるなぁ。
+あれ？Javadocにないクラスがいくつかあるなぁ。あ、package privateなのか。
+
+* ConfigurationPrinterHelper
+* DialectSetConfiguration
 
 ## ITemplateEngine
 
@@ -29,7 +32,7 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
 ## DialectConfiguration
 
-ダイアレクトの設定っぽい。 `IDialect` あたりを見るときに出てくるんかな。
+`TemplateEngine` で使うためのダイアレクトの設定。 `IDialect` とprefixを持ってる。Dialect自体にもprefixがあるみたいで、それよりこっちのが強いみたい。
 
 ## EngineConfiguration
 
