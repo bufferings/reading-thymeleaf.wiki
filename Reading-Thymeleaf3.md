@@ -11,11 +11,51 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
 ## TemplateEngine
 
-`ITemplateEngine` の out-of-the-box 実装。
+テンプレート処理のメインクラス。Thymeleafが提供する `ITemplateEngine` の唯一の out-of-the-box 実装。
 
-（いまここ）
+### Creating an instance of TemplateEngine
 
-あれ？Javadocにないクラスがいくつかあるなぁ。あ、package privateなのか。
+コスト高いから1回にしとこ。
+
+### Configuring the TemplateEngine
+
+* Template Resolvers
+  * テンプレートの解決用
+  * 1個も設定してない場合は、 `StringTemplateResolver` が使用される
+* Dialects
+  * どう処理するか
+  * 指定してなかったら `StandardDialect` が使用される
+  * Dialectにはデフォルトprefixがある
+  * でもsetとかaddするときにprefixを指定するとdefaultのじゃなくてそっちが使われる
+  * 複数のDialectが同じprefixを持つこともできる
+* Message Resolvers
+  * i18n用
+  * 指定してなかったら `StandardMessageResolver` が使用される
+* Link Builder
+  * URL生成用
+  * 指定してなかったら `StandardLinkBuilder` が使用される。それは特定のタイプのURLに対して、Servlet APIを使用する。
+* Cache Manager
+  * パースされたテンプレートや式をキャッシュする
+  * デフォルトで `StandardCacheManager` が使用される
+  * `null` をセットするとキャッシュされなくなる
+
+### Template Execution
+
+1. コンテキストを作成する
+  * ロケールと変数
+  * 標準実装はContext
+  * ServletAPIを使ってるなら、IWebContextを使って、セッション、リクエスト、サーブレットコンテキストにアクセスできる
+2. テンプレート処理
+  * processメソッド
+  * Stringを返すやつか、Writerを使うやつに分かれる
+
+### Inside
+
+* 処理時間を出力するためのTimerロガーがある
+* (イマココ)
+
+
+## package private
 
 * ConfigurationPrinterHelper
 * DialectSetConfiguration
