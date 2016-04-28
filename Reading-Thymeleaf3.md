@@ -35,9 +35,9 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 * ClassLoaderTemplateResource.java
 * FileTemplateResource.java
 * ServletContextTemplateResource.java
-* StringTemplateResource.java
 * UrlTemplateResource.java
-
+* StringTemplateResource.java
+  * 他のはテンプレート名として処理されるけど、これだけは、渡した文字列がそのままテンプレートになる
 
 # templateMode
 
