@@ -2,25 +2,22 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
 # templateresolver
 
-## AbstractConfigurableTemplateResolver.java
+## ITemplateResolver.java
 
 ## AbstractTemplateResolver.java
 
-## ClassLoaderTemplateResolver.java
-
-## DefaultTemplateResolver.java
-
-## FileTemplateResolver.java
-
-## ITemplateResolver.java
-
-## ServletContextTemplateResolver.java
-
-## StringTemplateResolver.java
+## AbstractConfigurableTemplateResolver.java
 
 ## TemplateResolution.java
 
-## UrlTemplateResolver.java
+## Implementations
+
+* DefaultTemplateResolver.java
+* ClassLoaderTemplateResolver.java
+* FileTemplateResolver.java
+* ServletContextTemplateResolver.java
+* UrlTemplateResolver.java
+* StringTemplateResolver.java
 
 # templateresource
 
@@ -31,6 +28,8 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 実装に関係なく `Reader` が取得できるよ。
 
 リソースオブジェクトが存在してても、実際にそのリソースがあるかどうかは `exists()` でチェックする。でも、それ自体は例えばインターネット上のリソースの場合、通信コストが発生するよ。と。
+
+## Implementations
 
 * ClassLoaderTemplateResource.java
 * FileTemplateResource.java
