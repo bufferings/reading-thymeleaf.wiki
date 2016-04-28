@@ -24,18 +24,6 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
 # templateresource
 
-## ClassLoaderTemplateResource.java
-
-## FileTemplateResource.java
-
-## ServletContextTemplateResource.java
-
-## StringTemplateResource.java
-
-## TemplateResourceUtils.java
-
-## UrlTemplateResource.java
-
 ## ITemplateResource.java
 
 リソース自体をあらわすオブジェクトになる。テンプレートリゾルバーで作成されて返される。
@@ -43,6 +31,13 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 実装に関係なく `Reader` が取得できるよ。
 
 リソースオブジェクトが存在してても、実際にそのリソースがあるかどうかは `exists()` でチェックする。でも、それ自体は例えばインターネット上のリソースの場合、通信コストが発生するよ。と。
+
+* ClassLoaderTemplateResource.java
+* FileTemplateResource.java
+* ServletContextTemplateResource.java
+* StringTemplateResource.java
+* UrlTemplateResource.java
+
 
 # templateMode
 
