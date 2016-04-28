@@ -2,13 +2,21 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
 # templateresolver
 
+## TemplateResolution.java
+
+ITemplateResolverの実装から返される。
+
+* TemplateModeを持つ
+* TemplateResourceを持つ
+  * リソースの存在チェック済みかどうかのフラグを持つ
+* DecoupledLogicを使うかどうかのフラグがあるけど、DecoupledLogicがまだよく分かってない
+* キャッシュエントリーがまだ有効かどうかのフラグを持つ
+
 ## ITemplateResolver.java
 
 ## AbstractTemplateResolver.java
 
 ## AbstractConfigurableTemplateResolver.java
-
-## TemplateResolution.java
 
 ## Implementations
 
