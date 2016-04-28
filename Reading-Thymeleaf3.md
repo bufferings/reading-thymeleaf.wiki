@@ -28,8 +28,6 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 
 ## FileTemplateResource.java
 
-## ITemplateResource.java
-
 ## ServletContextTemplateResource.java
 
 ## StringTemplateResource.java
@@ -37,6 +35,14 @@ http://www.thymeleaf.org/apidocs/thymeleaf/3.0.0.BETA03/
 ## TemplateResourceUtils.java
 
 ## UrlTemplateResource.java
+
+## ITemplateResource.java
+
+リソース自体をあらわすオブジェクトになる。テンプレートリゾルバーで作成されて返される。
+
+実装に関係なく `Reader` が取得できるよ。
+
+リソースオブジェクトが存在してても、実際にそのリソースがあるかどうかは `exists()` でチェックする。でも、それ自体は例えばインターネット上のリソースの場合、通信コストが発生するよ。と。
 
 # templateMode
 
@@ -87,12 +93,10 @@ HTML, XML, TEXT, JAVASCRIPT, CSS, RAW
 ### Inside
 
 * 処理時間を出力するためのTimerロガーがある
-* decoupledTemplateLogicResolver, engineContextFactoryがきになるけど。
-* まぁ特に他には何もしてない。
+* decoupledTemplateLogicResolver, engineContextFactoryが気になる気もするけど関係ない気もする
+* このクラス自体はテンプレート処理は特に何もしてない。
 * TemplateManagerってのがでてきてそれがprocessしてるっぽい
 * Dialectにはprefixが重要っぽい
-
-
 
 ## package private
 
