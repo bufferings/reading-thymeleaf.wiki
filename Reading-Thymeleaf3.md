@@ -10,7 +10,7 @@ ITemplateResolverの実装から返される。
 * TemplateResourceを持つ
   * リソースの存在チェック済みかどうかのフラグを持つ
 * DecoupledLogicを使うかどうかのフラグがあるけど、DecoupledLogicがまだよく分かってない
-* キャッシュエントリーがまだ有効かどうかのフラグを持つ
+* キャッシュエントリーがまだ有効かどうかのフラグを持つ(ICacheEntryValidity)
 
 ## ITemplateResolver.java
 
