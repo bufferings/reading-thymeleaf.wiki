@@ -14,6 +14,8 @@ ITemplateResolverの実装から返される。
 
 ## ITemplateResolver.java
 
+TemplateResolutionを返す。存在チェックはパフォーマンスに影響がある場合があるので実装の設定による。
+
 ## AbstractTemplateResolver.java
 
 ## AbstractConfigurableTemplateResolver.java
