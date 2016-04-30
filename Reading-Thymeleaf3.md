@@ -16,9 +16,15 @@ ITemplateResolverの実装から返される。
 
 TemplateResolutionを返す。存在チェックはパフォーマンスに影響がある場合があるので実装の設定による。
 
+TemplateEngineは複数のTemplateResolverを持つ事ができるので、getOrderの順番でチェックしていく。
+
 ## AbstractTemplateResolver.java
 
+サラッと読んだだけなんだけども。もしかしたらちゃんと理解した方が良いのかも。
+
 ## AbstractConfigurableTemplateResolver.java
+
+サラッと読んだだけなんだけども。もしかしたらちゃんと理解した方が良いのかも。
 
 ## Implementations
 
